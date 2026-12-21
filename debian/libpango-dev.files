@@ -1,0 +1,3 @@
+usr/include/*
+usr/lib/libpango*-1.0.dylib
+usr/lib/pkgconfig

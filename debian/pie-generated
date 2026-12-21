@@ -1,0 +1,7 @@
+debian/build/obj/meson-private/pango.pc
+debian/build/obj/meson-private/pangocairo.pc
+debian/build/obj/meson-private/pangofc.pc
+debian/build/obj/meson-private/pangoft2.pc
+debian/build/obj/meson-private/pangoot.pc
+debian/build/obj/pango/pango-enum-types.h
+debian/build/obj/pango/pango-features.h

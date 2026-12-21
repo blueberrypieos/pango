@@ -1,0 +1,38 @@
+Source: pango
+Section: community/libs
+Priority: optional
+Maintainer: Maxwell <maxwell@blueberrypieos.com>
+Build-Depends: pietoolchain-host (>= 0.3.5), pietoolchain-sdk (>= 0.3.6),
+ meson (>= 1.2.0), ninja-build:native, pkgconf:native, python3:native,
+ gcc:native, libglib2.0-dev-bin:native,
+ libglib-dev (>= 2.90.2+ds1-1), libharfbuzz-dev (>= 15.2.0+ds1-1),
+ libfribidi-dev (>= 1.0.18+ds1-1), libcairo-dev (>= 1.18.6+ds1-1),
+ fontconfig-dev (>= 2.17.1+ds1-1), libfreetype-dev (>= 2.14.3+ds1-1)
+Standards-Version: 4.7.4
+Homepage: https://gitlab.gnome.org/GNOME/pango
+Vcs-Git: https://github.com/blueberrypieos/pango.git -b blueberry-pie-os/latest
+Vcs-Browser: https://github.com/blueberrypieos/pango
+Rules-Requires-Root: no
+
+Package: libpango
+Architecture: darwin-arm64
+Depends: libglib (>= 2.90.2+ds1-1), libharfbuzz (>= 15.2.0+ds1-1),
+ libfribidi (>= 1.0.18+ds1-1), libcairo (>= 1.18.6+ds1-1),
+ fontconfig (>= 2.17.1+ds1-1), libfreetype (>= 2.14.3+ds1-1),
+ libsystem (>= 1356-3)
+Description: Text layout and rendering library
+ Pango lays out and renders text in many scripts. It shapes text with
+ HarfBuzz, finds fonts with Fontconfig and FreeType, and draws with
+ cairo. The package includes pango-view, pango-list and
+ pango-segmentation.
+
+Package: libpango-dev
+Section: community/libdevel
+Architecture: darwin-arm64
+Depends: libpango (= ${binary:Version}), libglib-dev (>= 2.90.2+ds1-1),
+ libharfbuzz-dev (>= 15.2.0+ds1-1), libfribidi-dev (>= 1.0.18+ds1-1),
+ libcairo-dev (>= 1.18.6+ds1-1), fontconfig-dev (>= 2.17.1+ds1-1),
+ libfreetype-dev (>= 2.14.3+ds1-1)
+Description: Text layout and rendering library: development files
+ Headers, link libraries and pkg-config metadata for building against
+ Pango.
